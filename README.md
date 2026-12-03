@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:04.12.2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -12,31 +12,22 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+1. Start a new sketch and draw a 30.00 square centered at the origin, adding diagonal construction lines across the corners.
+ <img width="777" height="633" alt="image" src="https://github.com/user-attachments/assets/05f8a53e-f7f7-4989-8c4c-521261f2a8d4" />
 
-### STEP-2:
-Select sketch option and choose create sketch
+2. Click Finish Sketch and Extrude the square shape to form the top plate.
+3. Create a sketch on the bottom face of the top plate and draw four small 2.00 × 2.00 squares at each corner.
+ <img width="767" height="688" alt="image" src="https://github.com/user-attachments/assets/4d49bd11-9f4f-4c09-9645-aaf001a31626" />
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
-
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
-
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+4. Extrude the four corner squares downward to form the legs and complete the 3D model.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="965" height="761" alt="image" src="https://github.com/user-attachments/assets/9fc95c2b-9982-41e4-98a2-b33d911d2e8d" />
 
+<img width="1090" height="768" alt="image" src="https://github.com/user-attachments/assets/8f3d66c5-841e-41c8-99be-73e4034b3551" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
